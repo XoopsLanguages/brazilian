@@ -89,7 +89,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'Mensagem privada');
 define('_MI_SYSTEM_MENUS_ACTIVE', 'Ativar sistema de menu');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Habilite o sistema de gerenciamento de menu integrado para navegação no site');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Ativar administração de idiomas');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Gerencie o registro de localidades, pacotes de idiomas, verificações de integridade e substituições de tradução do site.');
 define('_MI_SYSTEM_BNAME14', 'Alternador de idiomas');

@@ -124,4 +124,7 @@ if (defined('FOR_XOOPS_LANG_CHECKER') || !defined($constpref . '_LOADED')) {
     // 3.60
     define($constpref . '_ADMINSTATS', 'Visão Geral');
     define($constpref . '_BANIP_TIME0DSC', 'Tempo de suspensão em segundos para banimentos automáticos de IP');
+    // 3.6.3
+    define($constpref . '_DISABLE_XMLRPC', 'XML-RPC');
+    define($constpref . '_DISABLE_XMLRPC_BUGS', 'Vulnerabilidades do XML-RPC e do XOOPS 2.0.9.2');
 }

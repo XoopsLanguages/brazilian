@@ -139,3 +139,21 @@ define('_US_DESCRIPTIONMAX', 'Comprimento máximo: %s');
 
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Tem certeza de que deseja sair?');
+
+// ---- scaffolded for [brazilian] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'A senha contém um caractere que não pode ser usado.');
+define('_US_PWDTOOLONG', 'A senha excede o comprimento máximo.');
+define('_US_FORGETDEVICES', 'Esquecer dispositivos lembrados');
+define('_US_FORGETDEVICES_CONFIRM', 'Impedir que todos os dispositivos que lembram desta conta entrem automaticamente? Cada um pedirá a sua senha na próxima vez. As sessões já abertas em outros dispositivos continuam abertas até terminarem; altere a sua senha para encerrá-las também.');
+define('_US_FORGETDEVICES_DONE', 'Seus dispositivos lembrados foram esquecidos. Cada um pedirá a sua senha na próxima vez.');
+define('_US_FORGETDEVICES_FAILED', 'Não foi possível esquecer seus dispositivos lembrados. Tente novamente mais tarde.');
+define('_US_REMEMBER_NOT_CLEARED', 'Não foi possível limpar no servidor um login lembrado neste dispositivo. O proprietário pode interrompê-lo com «Esquecer dispositivos lembrados» nas configurações da conta dele.');
+define('_US_LOGOUT_UNCONFIRMED', 'Este dispositivo saiu da conta, mas o site não conseguiu confirmar que o login lembrado foi cancelado. Se achar que o cookie foi copiado, use «Esquecer dispositivos lembrados» ou altere a sua senha.');
+define('_US_REMEMBER_NOT_SAVED', 'Você entrou, mas não foi possível lembrar este dispositivo. A sua senha será solicitada na próxima vez.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Webmasters');
+define('_US_GROUP_USERS', 'Usuários Registrados');
+define('_US_GROUP_ANONYMOUS', 'Usuários Anônimos');
+define('_US_LANGUAGE', 'Idioma');
+define('_US_LANGUAGE_DESC', 'Selecione o idioma usado na sua conta.');

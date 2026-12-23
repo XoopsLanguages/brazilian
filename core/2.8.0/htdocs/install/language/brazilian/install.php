@@ -209,3 +209,12 @@ define('READY_SAVE_MAINFILE', 'O instalador está pronto para salvar as configur
 // 2.7.1
 define('MISSING_REQUIRED_EXTENSIONS', 'Required PHP extensions are missing');
 define('MISSING_REQUIRED_EXTENSIONS_MSG', 'XOOPS cannot be installed because the following mandatory PHP extension(s) are not available: %s. Enable them in your PHP configuration (php.ini) and restart your web server, then reload this page.');
+
+// ---- scaffolded for [brazilian] from english/htdocs/install/language/english/install.php ----
+define('ADMIN_SHOW_PASSWORDS', 'Mostrar senhas');
+define('ADMIN_HIDE_PASSWORDS', 'Ocultar senhas');
+define('ERR_PASSWORD_CHARACTER', 'A senha contém um caractere que não pode ser usado.');
+define('TOGGLE_NAVIGATION', 'Alternar navegação');
+
+// XOOPS 2.8.0
+define('ERR_LIBRARIES_NOT_INSTALLED', 'As bibliotecas do XOOPS não estão instaladas nesta pasta: vendor/autoload.php ou a biblioteca XMF está ausente. Use o pacote de lançamento, que as inclui, ou execute "composer install" na pasta raiz do código-fonte.');

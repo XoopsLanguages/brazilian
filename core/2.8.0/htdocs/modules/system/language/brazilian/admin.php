@@ -83,3 +83,7 @@ define('_AM_SYSTEM_ACTIVE', 'Ativo');
 // Menus
 define('_AM_SYSTEM_MENUS', 'Cardápios');
 define('_AM_SYSTEM_MENUS_DESC', 'Gerenciar menus de navegação do site');
+
+// XOOPS 2.8.0
+define('_AM_SYSTEM_LANGUAGES', 'Idiomas');
+define('_AM_SYSTEM_LANGUAGES_DESC', 'Gerencie os idiomas de interface instalados, o status dos pacotes de idiomas e as substituições de tradução do site.');

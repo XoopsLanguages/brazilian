@@ -60,3 +60,7 @@ define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'registro(s)');
 define('_AM_SYSTEM_MAINTENANCE_TIPS', '<ul>
 <li>Você pode realizar uma manutenção simples da sua instalação XOOPS: limpar a pasta de cache e a tabela de sessões, e realizar a manutenção das suas tabelas</li>
 </ul>');
+
+// ---- scaffolded for [brazilian] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Não foi possível criar ou proteger o diretório do dump, então nenhum dump foi gravado.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'O dump foi gravado, mas não foi possível restringir as permissões dele ao proprietário (0600). Verifique o arquivo antes de deixá-lo no servidor.');
